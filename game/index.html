@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chainspell — every word begins where the last one ended</title>
+<meta name="description" content="Chainspell: a word game where every word must start with the last letter of the word before it. Trace words across touching letters, grow the chain, and beat the clock.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #f7f0dd; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Chainspell: trace words across touching letters. Every word must start with the last letter of the word before it."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
